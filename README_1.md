@@ -2,7 +2,7 @@
 
 <font face="Georgia, 'Times New Roman', serif">
 
-# 👑 Aung Ko Ko Oo
+#  Aung Ko Ko Oo
 ### *Researcher & Engineer in HPC, AI/ML & Low-Resource NLP*
 
 `Kobe, Hyogo, Japan` · `B.Sc. CS (3.8/4.0)` · `MITx SDS` · `UoE M.Sc. HPC with Data Science ('27)`
