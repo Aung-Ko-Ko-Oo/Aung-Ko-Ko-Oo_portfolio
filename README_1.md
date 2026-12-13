@@ -2,10 +2,10 @@
 
 <font face="Georgia, 'Times New Roman', serif">
 
-# 👑 𝓐𝓾𝓷𝓰 𝓚𝓸 𝓚𝓸 𝓞𝓸
+#  𝓐𝓾𝓷𝓰 𝓚𝓸 𝓚𝓸 𝓞𝓸
 ### ✨ *𝓡𝓮𝓼𝓮𝓪𝓻𝓬𝓱𝓮𝓻 & 𝓔𝓷𝓰𝓲𝓷𝓮𝓮𝓻 𝓲𝓷 𝓗𝓟𝓒, 𝓐𝓘/𝓜𝓛 & 𝓛𝓸𝔀-𝓡𝓮𝓼𝓸𝓾𝓻𝓬𝓮 𝓝𝓛𝓟* ✨
 
-📍 `Kobe, Hyogo, Japan` · 🎓 `B.Sc. CS (3.8/4.0)` · 🏛️ `MITx SDS` · 🏴󠁧󠁢󠁳󠁣󠁴󠁿 `UoE M.Sc. HPC with Data Science ('27)`
+📍 `Kobe, Hyogo, Japan` · 🎓 `B.Sc. CS (3.8/4.0)` · 🏛️ `MITx SDS` · 🏴󠁧󠁢󠁳󠁣󠁴󠁿 `The University of Edinburgh M.Sc. HPC with Data Science ('27)`
 
 [![University of Edinburgh](https://img.shields.io/badge/The%20University%20of%20Edinburgh-M.Sc.%20HPC%20%26%20Data%20Science-2B1B17?style=for-the-badge&logo=scotland&logoColor=D4AF37)](https://www.ed.ac.uk/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Aung_Ko_Ko_Oo-2B1B17?style=for-the-badge&logo=github&logoColor=D4AF37)](https://aung-ko-ko-oo.github.io/Aung-Ko-Ko-Oo_portfolio/)
