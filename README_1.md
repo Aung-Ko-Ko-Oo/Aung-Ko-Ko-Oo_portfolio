@@ -7,7 +7,7 @@
 
 `Kobe, Hyogo, Japan` · `B.Sc. CS (3.8/4.0)` · `MITx SDS` · `UoE M.Sc. HPC with Data Science ('27)`
 
-[![GitHub](https://img.shields.io/badge/GitHub-Optim2233-2B1B17?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/Optim2233)
+[![GitHub](https://img.shields.io/badge/GitHub-Optim2233-2B1B17?style=for-the-badge&logo=github&logoColor=D4AF37)](https://aung-ko-ko-oo.github.io/Aung-Ko-Ko-Oo_portfolio/)
 [![Email](https://img.shields.io/badge/Email-AungKoKoOo%40my.uopeople.edu-4A151B?style=for-the-badge&logo=gmail&logoColor=D4AF37)](mailto:AungKoKoOo@my.uopeople.edu)
 
 </font>
